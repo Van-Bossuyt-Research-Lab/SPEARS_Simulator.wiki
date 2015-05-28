@@ -1,8 +1,8 @@
 # Download Eclipse
 1. Go to [Eclipse/Downloads](https://eclipse.org/downloads/) and download the most recent Eclipse IDE (currently Luna) for your operating system
 1. Follow through the installation
-1. Run the Eclipse and you should see something like this
-![Eclipse Splash and Workbench Selection](https://lh3.googleusercontent.com/Qc9B9dthZlc68964TuPqs8glXT4XDG2grQj1qgvyOCXp9ed-jV89tZYZlz9eC4RYmhFISGU4xAtzL0g=w1413-h698)
+1. Run the Eclipse and you should see something like this  
+![Eclipse Launcher](https://lh5.googleusercontent.com/DPHBTdkH7xoTzKijjWmPA5gdHrM6LBz7saL7hWQe42Z6Jvgu-cS1oBSHyYG4HVV7zsoPfsBMILg2f_s=w1413-h698)
 1. Use browse to create a new folder where you want your project to live
 1. If you're going to be using only this folder you can check "Use this as the default"
 1. Hit "OK" and Eclipse should open
@@ -36,11 +36,11 @@ Whether you are on Mac or Windows I would recommend using GitHub for Windows (Ma
 # Getting the Project
 ## Navigate to the repository on GitHub.com
 1. In the top left of the GitHub home page change the user from yourself to CSM-PHM-Project  
-![GitHub Profile Select](https://lh3.googleusercontent.com/QMXkwaXyZXISgTSdv8aQVAjFMb_lm2GldbN6UllkjFAV3jltUpY0RPRXN3mlewIraDP45PTo8ly1ZUY=w1413-h698)  
+![GitHub Profile Select](https://lh4.googleusercontent.com/rW3_zl0uRi2OBerjN3tUQUVfN8CIOOCXAdbEWQbSV8xh-abgyHVWDThbw6iWXSSQGoHrkXDO1DXhxJE=w1413-h698)  
 1. On the right hand side of the page, select this repository  
-![Repository Selection](https://lh5.googleusercontent.com/fd0cNxJESrAF0IHci_XQDWZ5tnvQ8rSxxsN6_CIwi9qv5XBhPB7IRpKjNbwRI6t-xgL1KYSPz5-GVnM=w1413-h698)  
+![Repository Selection](https://lh3.googleusercontent.com/t7oTCrZxmcKCg4kBQP8yX6YLEwXCXz4-Ksier0TIP3QWXOw4Tm95A5c8r5Ey_awyZ5G21q2KKnIJSuE=w1413-h698)  
 1. Now in the bottom right corner you should see something like this:  
-![Repository Clone Options](https://lh3.googleusercontent.com/W3NIsG6-ATw3lbI47dS4s1W9zNlIyUxcl7cnuopS2cYX6MySukKzj6FdoAib6AS8ynLGPKwR-XBp7UU=w1413-h698)  
+![Repository Clone Options](https://lh3.googleusercontent.com/1NMHC6AYvH1e8dbXkP0LUI6aBkoo0HBcFCW3lxAOxCbvA4qHD4WC6DskTsMjS3Bfhu53FF7KdTdi3qI=w1413-h698)  
 1. If you are using GitHub click "Clone in Desktop", if you are using Git copy the URL
 
 ## On GitHub
@@ -61,16 +61,16 @@ Whether you are on Mac or Windows I would recommend using GitHub for Windows (Ma
 # Opening the Project in Eclipse
 1. Go Back to Eclipse
 1. In the top left corner select "New Java Project" from the new menu  
-![New Project in Eclipse](https://lh3.googleusercontent.com/ZJLIqH1aDWLLlgczmnsxD17zYqzxGi9alkvl1LXczU6FO-01rMsBces0WaG4493hGDpIm5hc0Pwnk34=w1413-h698)  
+![New Project in Eclipse](https://lh3.googleusercontent.com/n4lfMJWoksqgNONwDq1uaAldckhVmnRSBUpzTa5OoiTXFboPp0sJ8BpfvdheLKtx1IHFSTpVcW2LV9M=w1413-h698)  
 1. In the "Project name:" field type the name of the project  
-![Naming a New Eclipse Project](https://lh4.googleusercontent.com/85ijnpfrcZ43HLuPIMlHE7c8e9KNH3t0_wkijN8E89mG1JEsWv1O5nOTzZwf88g2-lncBo8eAZF4SCw=w1413-h698)
+![Naming a New Eclipse Project](https://lh5.googleusercontent.com/WKW3KzzOMqjFgPcb_NPYrPEXtPZf4irGcrsEiHESuhT_DekHujg6slHPflHRHjU1LN2qbBMR8GCQ5Dg=w1413-h698)
 1. You should get an info at the bottom about the wizard automatically configuring things.  If you didn't check the name of the folder the project is actually residing in
 1. Press finish to load the project
 
 # Resolving Errors
 The project is probably already showing an error.  That's OK
 1. Right-click on the project and hover over "Build Path" and choose "Add Libraries"  
-![Adding Libraries](https://lh4.googleusercontent.com/31nb8CBqSlvvXvAKaj2csVrjN_LxTiYhshaubl70z_rzWuOduNbgE5lTs_GG1UHyVILSCu_PZ4iOBM4=w1413-h698)  
+![Adding Libraries](https://lh3.googleusercontent.com/3RROJ9-8B36I6iA3tbNAkDOEMkVkz0DM2x26fCO-gy3db-o0Yqsz8El8w5TYMKRg_amfTlCUQkbDNy0=w1413-h698)  
 1. In the pop-up menu select "JUnit", press next, select "JUnit4", and press finish
 1. That will add the JUnit testing library to the project
 1. Next in the Package Explorer open the "(default Package)" and right-click on "Autonomus_Rover_Code_Template.java"
