@@ -1,13 +1,3 @@
-# Download Eclipse
-1. Go to [Eclipse/Downloads](https://eclipse.org/downloads/) and download the most recent Eclipse IDE (currently Luna) for your operating system
-1. Follow through the installation
-1. Run the Eclipse and you should see something like this  
-![Eclipse Launcher](https://lh5.googleusercontent.com/DPHBTdkH7xoTzKijjWmPA5gdHrM6LBz7saL7hWQe42Z6Jvgu-cS1oBSHyYG4HVV7zsoPfsBMILg2f_s=w1413-h698)
-1. Use browse to create a new folder where you want your project to live
-1. If you're going to be using only this folder you can check "Use this as the default"
-1. Hit "OK" and Eclipse should open
-1. Minimize this, we'll come back to it
-
 # Download Git or GitHub
 Whether you are on Mac or Windows I would recommend using GitHub for Windows (Mac).  If you want to be traditional or are familiar with command line you can use git, but it's a little less intuitive.
 ## Downloading GitHub
@@ -58,28 +48,41 @@ Whether you are on Mac or Windows I would recommend using GitHub for Windows (Ma
 1. You may be asked to sign into GitHub depending on what we've set the visibility as
 1. And you got it
 
-# Opening the Project in Eclipse
-1. Go Back to Eclipse
-1. In the top left corner select "New Java Project" from the new menu  
-![New Project in Eclipse](https://lh3.googleusercontent.com/n4lfMJWoksqgNONwDq1uaAldckhVmnRSBUpzTa5OoiTXFboPp0sJ8BpfvdheLKtx1IHFSTpVcW2LV9M=w1413-h698)  
-1. In the "Project name:" field type the name of the project  
-![Naming a New Eclipse Project](https://lh5.googleusercontent.com/WKW3KzzOMqjFgPcb_NPYrPEXtPZf4irGcrsEiHESuhT_DekHujg6slHPflHRHjU1LN2qbBMR8GCQ5Dg=w1413-h698)
-1. You should get an info at the bottom about the wizard automatically configuring things.  If you didn't check the name of the folder the project is actually residing in
-1. Press finish to load the project
+# Set Up Your IDE
+Use either Eclipse or IntelLiJ (recommended) to work on and run the project.
+## Download IntelliJ
+1. Go to [Download IDEA](https://www.jetbrains.com/idea/download/#section=windows) and select the community edition
+1. Run through the installer, defaults are fine
+1. At the add ins page, make sure JUnit and MAVEN are selected
+1. Run
 
-# Resolving Errors
-The project is probably already showing an error.  That's OK
-1. Right-click on the project and hover over "Build Path" and choose "Add Libraries"  
-![Adding Libraries](https://lh3.googleusercontent.com/3RROJ9-8B36I6iA3tbNAkDOEMkVkz0DM2x26fCO-gy3db-o0Yqsz8El8w5TYMKRg_amfTlCUQkbDNy0=w1413-h698)  
-1. In the pop-up menu select "JUnit", press next, select "JUnit4", and press finish
-1. That will add the JUnit testing library to the project
-1. Next in the Package Explorer open the "(default Package)" and right-click on "Autonomus_Rover_Code_Template.java"
-1. Go back to "Build Path" but this time click "Exclude"
-1. Do the same thing for both the "docs" and "lib" packages
-1. "lib" should now appear as a folder instead of a package.  Open it.
-1. Go through and add all the ".jar" files to the build path using the same right-click menu you have been using.  Except RXTXcomm.jar, you don't need that one.
+## Download Eclipse
+1. Go to [Eclipse/Downloads](https://eclipse.org/downloads/) and download the most recent Eclipse IDE (currently Luna) for your operating system
+1. Follow through the installation
+1. Run the Eclipse and you should see something like this  
+![Eclipse Launcher](https://lh5.googleusercontent.com/DPHBTdkH7xoTzKijjWmPA5gdHrM6LBz7saL7hWQe42Z6Jvgu-cS1oBSHyYG4HVV7zsoPfsBMILg2f_s=w1413-h698)
+1. Use browse to create a new folder where you want your project to live
+1. If you're going to be using only this folder you can check "Use this as the default"
+1. Hit "OK"
 
-# Running the Project
-1. Click the big green play button ![Run](https://lh3.googleusercontent.com/5DpjHoM5mctNzZKFQ7psvjhUlBRmeX6irHWgJGtLx_zV-hLlk_fWomunJb57diX4TIeer_ADRFC6BGg=w1413-h698) on the top of the page to run 
-1. The little bug next to the play button ![Debug](https://lh6.googleusercontent.com/BqRktSxDasu4ZwWUIFhzgFHWWz2QWR4wIf-OcGexQ93nWXSPb2dNgUCSiltML1jO4u9pWUa7dD5ED1g=w1413-h698) can be used to step through the program between breakpoints
-1. Breakpoints can be added by right-clicking to the left of the line numbers ![Brakpoint](https://lh5.googleusercontent.com/5_bhhNnbAILhoNnQCYYN8bPxlc3UjCrmvTGWlKKhMZL1bd0C0JCKRhFWwaty5zs1ftVk6hg5OrDqewc=w1413-h698)
+# Importing the Project
+## In IntelliJ
+1. Use to File -> New -> Project from Existing Sources
+1. Navigate to the folder you synced to Git and select pom.xml
+1. IntelliJ should recognize this as a MAVEN project
+1. Click through the rest of the options as default
+1. Project should now be open
+1. In the top menu bar select run configurations: "Edit Configurations"
+1. Use the green plus to create a new Applicatino run
+1. In the Before Launch box, use the green box to create a new MAVEN goal
+1. Enter `clean install`
+1. Save the configuration and rule
+
+## Opening the Project in Eclipse
+1. Use File -> Import
+1. Under Maven, select Existing Maven Projects
+1. Navigate to the project directory and select pom.xml
+1. Click through all as default
+1. On the top menu bar, open the drop down with the green play button and select Run Configurations
+1. Create a new Java Application called Run
+1. Create a new Maven task "clean install" and name it build
