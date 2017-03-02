@@ -1,7 +1,24 @@
 SPEARS is a framework for the creation of [simulated environments](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Creating-a-Simulated-Environment) in which [autonomous decision making behaviors](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Creating-New-Autonomous-Behaviors) can be evaluated. Currently, SPEARS supports a Mars Exploration Rover (MER) and a micro-sub. 
 
-## Risk Assessment 
+## Risk Analysis
+A wide variety of methods exist for performing failure analysis in physical systems. Commonly used methods include: Probabilistic Risk Assessment (PRA) which sees heavy utilization in nuclear power, defense, and aerospace; Reliability Block Diagrams (RBD) which provides insight into system reliability through modeling of parallel and serial failure flow paths through logic blocks containing statistical reliability data; Failure Modes and Effects Analysis (FMEA) which has found use in many industries since development for the military in the 1950s; and Fault Tree Analysis (FTA) which was developed in the 1960s for analysis of aerospace systems by Bell Labs. 
 
+### Hazard Rate Estimation
+One common metric in analyzing the probability of system failure during operation is calculation of a system's hazard rate. A hazard rate &lambda; is a probabilistic representation of failure in a system over a set period of time. Generally, the estimation of risk using a hazard rate is performed by using an exponential distribution (CITATION) to evaluate the expected rate of survivability _S_ at time _t_. 
+
+[EQUATION]
+
+The expected survival rate _S_ can then be subtracted from 1 to determine the expected failure rate _F_.
+
+[EQUATION]
+
+Under this convention, the rate of survivability _S_ describes the probability that the system will not have failed by time _t_, and the rate of failure _F_ is the probability that the system will have experienced failure by time _t_. 
+
+SPEARS enables failure rate estimation through the generation of hazards with variable rates in the environment. An average mission hazard rate &Lambda; can be found by summing the product of the time exposed to a hazard and then dividing by the total mission duration. 
+
+[EQUATION]
+
+&Lambda; can be substituted for &lambda; in the expected failure rate equation about to determine the probability of mission failure over time. 
 
 ## Autonomous Mobile Systems 
 Autonomous mobile systems broadly contains both autonomous vehicles such as cars, planes, or space craft and mobile robotic systems such as planetary rovers, industrial robots, or home assistants. One of the earliest examples of autonomous behavior in a mobile system is William Grey Walter's robotic tortoises, which were developed in the 1950s (CITATION). Walter's tortoises used a simple circuit consisting of vacuum tubes and primitive detectors to actuate motors and move towards an emitted light. These simple systems were the start of an explosion of development in robotics over the next seven decades. 
@@ -11,6 +28,8 @@ In the early 60's the John Hopkins Beast (CITATION) was designed to be self-sust
 (SECTION ON 80s-2000, GENGHIS/MIT, DIRECT DRIVE ARMS, VaMoRs, ) 
 
 (MODERN MOBILE ROBOTIC SYSTEMS)
+
+### Path Finding
 
 ## Simulators
 [PLACE HOLDER, BACKGROUND ON SIMULATORS]
