@@ -30,6 +30,7 @@ In the early 1960s, the John Hopkins Beast (CITATION) was designed to be self-su
 (MODERN MOBILE ROBOTIC SYSTEMS)
 
 ### Path Finding
+Computational methods for path finding based on terrain evaluation was developed in the 1960s (citation GLPFDOE 17) and has since matured for use in transportation infrastructure, navigation, logistics, robotics, and aeronautics (citations 18-21 GLPFDOE). 
 
 ## Simulators
 [PLACE HOLDER, BACKGROUND ON SIMULATORS]
