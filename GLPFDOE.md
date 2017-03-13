@@ -23,7 +23,7 @@ Global to Local Path Finding, Design, and Operation Exploration (GLPFDOE) attemp
 5. Break path into shorter sections for use in Phase 2
 
 ## Phase 2: In-Situ Test 
-1. Adjust deviation penalty parameter, &Beta
+1. Adjust deviation penalty parameter, &Beta;
 2. Place system of interest in desired environment 
 3. Perform mission test run and record points scored and hazards encountered 
 4. Tabulate and score results for the run 
