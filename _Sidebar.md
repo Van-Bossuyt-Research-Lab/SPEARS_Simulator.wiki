@@ -6,6 +6,6 @@
    * [Creating Environments](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Creating-a-Simulated-Environment)
    * [Creating Behaviors](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Creating-New-Autonomous-Behaviors)
 * EXAMPLES
-   * [RAIR]
+   * [RAIR](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/RAIR)
    * [GORADRO]
    * [GLPFDOE] 
