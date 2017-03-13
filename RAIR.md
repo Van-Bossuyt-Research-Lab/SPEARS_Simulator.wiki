@@ -16,6 +16,7 @@ A risk attitude is a preference towards an acceptable level of risk when making 
 
 # Methodology 
 The RAIR method consists of 11 steps. 
+
 1. The rover determines its current location and heading.
 2. The rover determines the direction and distance to target position. 
 3. The rover checks status of mechanical and electrical sub-systems. 
