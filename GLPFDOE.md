@@ -18,7 +18,7 @@ Global to Local Path Finding, Design, and Operation Exploration (GLPFDOE) attemp
 ## Phase 1: Generate Path Plan
 1. Gather telemetry data
 2. Generate map from telemetry 
-3. Analyze terrain using GORADRO(LINK) based utility function
+3. Analyze terrain using [GORADRO](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/GORADRO) based utility function
 4. Find best path between mission objective waypoints 
 5. Break path into shorter sections for use in Phase 2
 
