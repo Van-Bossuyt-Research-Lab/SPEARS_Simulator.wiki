@@ -8,4 +8,4 @@
 * EXAMPLES
    * [RAIR](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/RAIR)
    * [GORADRO](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/GORADRO)
-   * [GLPFDOE] 
+   * [GLPFDOE](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/GLPFDOE)
