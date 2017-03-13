@@ -33,6 +33,7 @@ Global to Local Path Finding, Design, and Operation Exploration (GLPFDOE) attemp
 2. Analyze each design based on previous run data 
 3. Score designs based on ability to perform mission successfully 
 4. Select best design as new primary system design 
+5. Return to Phase 2 until desired level of system reliability is achieved 
 
 # Case Study 
 
