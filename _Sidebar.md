@@ -7,5 +7,5 @@
    * [Creating Behaviors](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Creating-New-Autonomous-Behaviors)
 * EXAMPLES
    * [RAIR](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/RAIR)
-   * [GORADRO]
+   * [GORADRO](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/GORADRO)
    * [GLPFDOE] 
