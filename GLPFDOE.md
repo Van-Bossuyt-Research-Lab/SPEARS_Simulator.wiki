@@ -16,23 +16,23 @@ Global to Local Path Finding, Design, and Operation Exploration (GLPFDOE) attemp
 
 # Methodology 
 ## Phase 1: Generate Path Plan
-1.1. Gather telemetry data
-1.2. Generate map from telemetry 
-1.3. Analyze terrain using GORADRO(LINK) based utility function
-1.4. Find best path between mission objective waypoints 
-1.5. Break path into shorter sections for use in Phase 2
+1. Gather telemetry data
+2. Generate map from telemetry 
+3. Analyze terrain using GORADRO(LINK) based utility function
+4. Find best path between mission objective waypoints 
+5. Break path into shorter sections for use in Phase 2
 
 ## Phase 2: In-Situ Test 
-2.1 Adjust deviation penalty parameter, &Beta
-2.2 Place system of interest in desired environment 
-2.3 Perform mission test run and record points scored and hazards encountered 
-2.4 Tabulate and score results for the run 
+1. Adjust deviation penalty parameter, &Beta
+2. Place system of interest in desired environment 
+3. Perform mission test run and record points scored and hazards encountered 
+4. Tabulate and score results for the run 
 
 ## Phase 3: Physical Design Iteration 
-3.1 Generate functional models for new design iteration choices 
-3.2 Analyze each design based on previous run data 
-3.3 Score designs based on ability to perform mission successfully 
-3.4 Select best design as new primary system design 
+1. Generate functional models for new design iteration choices 
+2. Analyze each design based on previous run data 
+3. Score designs based on ability to perform mission successfully 
+4. Select best design as new primary system design 
 
 # Case Study 
 
