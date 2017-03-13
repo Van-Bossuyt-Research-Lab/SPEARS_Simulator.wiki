@@ -22,6 +22,7 @@ SPEARS enables failure rate estimation through the generation of hazards with va
 
 ### Prognostics and Health Management
 
+### Functional Models
 
 ## Autonomous Mobile Systems 
 Autonomous mobile systems broadly contain both autonomous vehicles such as cars, planes, or spacecraft, and mobile robotic systems such as planetary rovers, industrial robots, or home assistants. One of the earliest examples of autonomous behavior in a mobile system is William Grey Walter's robotic tortoises, which were developed in the 1950s (CITATION). Walter's tortoises used a simple circuit consisting of vacuum tubes and primitive detectors to actuate motors and move towards an emitted light. These simple systems were the start of an explosion of development in robotics over the next seven decades. 
