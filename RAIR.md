@@ -28,10 +28,15 @@ The RAIR method consists of 11 steps.
 10. The rover drives to the desired point. 
 11. Repeat from step 1 until target it reached. 
 
-This general method was improved upon in the GORADRO method. 
+This general method was improved upon in the [GORADRO](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/GORADRO) method. 
 
 # Case Study 
+To analyze the effectiveness of RAIR a case study was performed in the SPEARS simulator in which a rover navigated through a Mars based planetary environment to a target destination around environmental hazards. This was performed on an older version of SPEARS and current simulator features may not have been implemented. 
 
+[SIMULATOR INTERFACE AND GENERATED MAP IMAGES]
 
 # Results and Discussion 
-
+As seen below in paths for each map tended to be pretty convergent along topographical features of the terrain, however various risk attitudes did tend to diverge significantly when hazardous conditions were encountered. Additionally there appears to be a high degree of repeatability between trials. 
+[IMAGES OF PATHS GENERATED]
+One of the most notable results is that the behaviors that were too risk averse would eventually get to a point where the safest position was their current position and they would stop navigating towards the target. On the opposite side of behavior high risk tolerant behaviors would reach the target, but analysis of the paths they took would show that they likely would have experienced system failure from accumulated damage along the way. Between the two a behavior was found that was capable of taking enough risk to reach the objective, without exposing itself to so much danger that failure became inevitable. 
+[PLOTS]
