@@ -1,5 +1,5 @@
 # Introduction 
-Risk Attitude Informed Route-planning (RAIR) is a method for the navigation of an unknown hazardous environment with decisions biased towards a particular risk attitude. The advantages of a variable risk attitude are twofold; first a variable risk attitude allows for an autonomous system to use an optimal risk attitude for an environment allowing for maximization of objective yield and minimization of risk, secondly a risk attitude can be biased off of the optimal environmental attitude to be more risk averse and take less risks or more risk tolerant and accept more danger for greater yields. A conference paper has been published on RAIR in the proceedings of IDETC 2015 (citation). 
+Risk Attitude Informed Route-planning (RAIR) is a method for the navigation of an unknown hazardous environment with decisions biased towards a particular risk attitude. The advantages of a variable risk attitude are twofold; first a variable risk attitude allows for an autonomous system to use an optimal risk attitude for an environment allowing for maximization of objective yield and minimization of risk, secondly a risk attitude can be biased off of the optimal environmental attitude to be more risk averse and take less risks or more risk tolerant and accept more danger for greater yields. This page will discuss a case study performed in 2014 on a simulated rover navigating through an unknown hazardous environment to a target location. A conference paper has been published on RAIR in the proceedings of IDETC 2015 (citation). 
 
 # Background 
 ## Risk Attitude 
@@ -8,16 +8,27 @@ A risk attitude is a preference towards an acceptable level of risk when making 
 ## Autonomous Mobile Robots 
 [Autonomous mobile robots](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Background#autonomous-mobile-systems) have a long history, that is detailed in the background section of this wiki. The RAIR method was evaluated using a NASA Sojourner based chasis (CITATION). Sojourner launched in December of 1996 and arrived on Mars in July of 1997. The chasis of Sojourner consisted of a six wheel rocker-bogie suspension, solar cell array, batteries, and simple scientific payload, communication system, on board computer, and camera. 
 
-## Route Planning 
-
+## Path Finding
+[Path finding](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Background#path-finding) is the operation of navigating through an environment autonomously. Traditional path finding uses physical attributes of the environment to navigate around obstacles, but RAIR uses Prognostics and Health Management(LINK) to determine the risk presented to the system by the environment in additional to topographical information. 
 
 ## Prognostics and Health Management 
-
-
-## Functional Modelling 
+[Prognostics and Health Management](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Background#prognostics-and-health-management) (PHM) as a field aims to predict and mitigate failure in systems. Prognostics-Enabled Decision Making (PDM) is the practice of using PHM data to inform design or control decisions. RAIR is a form of PDM based control because it looks at the surrounding operating environment and makes navigational decisions based on the projected system health impacts of various paths. 
 
 # Methodology 
+The RAIR method consists of 11 steps. 
+1. The rover determines its current location and heading.
+2. The rover determines the direction and distance to target position. 
+3. The rover checks status of mechanical and electrical sub-systems. 
+4. The rover looks evenly distributed points around its current position. 
+5. The rover determines relevant point parameters with respect to target position and environmental hazards. 
+6. The rover takes populates an objective function with the parameters for each point. 
+7. The rover records the values of the objection function for each point. 
+8. The highest scoring point is selected as the next point for navigation. 
+9. The rover rotates to align its heading with the selected point. 
+10. The rover drives to the desired point. 
+11. Repeat from step 1 until target it reached. 
 
+This general method was improved upon in the GORADRO method. 
 
 # Case Study 
 
