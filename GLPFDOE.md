@@ -37,6 +37,7 @@ A risk attitude is a preference towards an acceptable level of risk when making 
 5. Return to Phase 2 until desired level of system reliability is achieved 
 
 # Case Study 
-
+A Sojourner based rover operating in a simulated Mars like environment was evaluated on its ability to navigate between multiple points through an environment with randomly distributed hazards and scientific points of interest. Maps were generated in SPEARS and then exported and blurred using MATLAB, and a global path plan was generated. The local path finding algorithm was able to divert from the planned path in order to avoid obstacles or capture scientific objectives. During the physical design iteration phase, environmental protection for specific types of hazards are added. 
 
 # Results and Discussion 
+GLPFDOE was shown to improve performance of a simulated planetary rover in a Mars-like environment. Future work will focus of the development of analysis of more complex control-design integration problems. 
