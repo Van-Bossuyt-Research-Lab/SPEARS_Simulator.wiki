@@ -21,8 +21,13 @@ SPEARS enables failure rate estimation through the generation of hazards with va
 &Lambda; can be substituted for &lambda; in the expected failure rate equation about to determine the probability of mission failure over time. 
 
 ### Prognostics and Health Management
+Prognostics and Health Management (PHM) as a field aims to predict and prevent failures in systems (CITE THESIS 25). Generally PHM focuses on the development of models and instrumentation that can better track and represent system health. Models offer a prediction of the results of an action on the physical state of the system. The process of making control, design, or management decisions based on PHM information is called Prognostics-Enabled Decision Making (PDM) (cite thesis 27). SPEARS was designed to model and test PDM based navigational and system control algorithms. 
 
 ### Functional Models
+Functional models represent mechanical, electrical, and information systems on functional level and are often used in early physical phases of design, though in recent years multiple methods have been put forward for use of functional models for PHM modeling (CITE TUMER WORK AND LINK TO PHM SECTION). The Functional Basis for Engineering Design (FBED) is the most commonly used form of functional modeling and establishes a common lexicon that can be used to describe the function of a system. FBED is often used with Function Flow Diagrams (FFD) (CITE THESIS 8) which are graphs in which blocks represent functions and directional lines represent flows that are being acted upon by the function. 
+
+**[FINISH THIS PARAGRAPH]**
+
 
 ## Autonomous Mobile Systems 
 Autonomous mobile systems broadly contain both autonomous vehicles such as cars, planes, or spacecraft, and mobile robotic systems such as planetary rovers, industrial robots, or home assistants. One of the earliest examples of autonomous behavior in a mobile system is William Grey Walter's robotic tortoises, which were developed in the 1950s (CITATION). Walter's tortoises used a simple circuit consisting of vacuum tubes and primitive detectors to actuate motors and move towards an emitted light. These simple systems were the start of an explosion of development in robotics over the next seven decades. 
