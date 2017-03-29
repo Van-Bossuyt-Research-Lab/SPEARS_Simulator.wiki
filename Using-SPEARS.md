@@ -7,9 +7,10 @@ SPEARS should now be building and run on your computer.  The next step is to get
 Platforms are controlled using a Physics Model and an Autonomous Code Model.  Physics Models should control how the Platform interacts with its Environment while the Autonomous Code Model should obtain information from the Environment and use it to make decisions and issue commands.
 
 ### Physics Models
-
+Physics models are control how your simulated platform interacts with its environment.  While there are default physics models included in our release, we highly recommend you define your own to suite your needs.  You can define your physics model any way you like, there is also an RK4 function to help you.  The most important thing is that you define DriveCommandHandlers for your physics models.  These handlers should take a text (String) command and use it to control elements of the physics model.  You can view the existing models for examples on how to implement these handlers.
 
 ### Autonomous Code Models
+Code Models are the primary focus of SPEARS.  As with with physics models you can define them however you like so long as they return a text (String) command.  If no action is to be taken, they should return an empty String: "".  You can look at the abstract class RoverAutonomousCode for examples of how your Code Models can generate unique logs.
 
 ## Modifying Environments
 Environments in SPEARS are two fold.  There are Modifiers which control how the environment Map is generated and Populators which exist within the map and are query-able after initialization.
