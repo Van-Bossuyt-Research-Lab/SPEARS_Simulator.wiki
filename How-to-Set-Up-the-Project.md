@@ -1,5 +1,8 @@
 If you are new to Git and/or Java development you should first go through the steps for [Setting Up Your Dev Environment](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Setting-Up-Your-Development-Envrionemt).  If you're an old hand at this continue below.
 
+# Installing Java
+SPEARS is written Java for platform independence and requires JRE 8 or later to be run.  You can download the latest version of Java [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+
 # Importing the Project
 SPEARS is configured using MAVEN as a build architecture and resources manager.  Most IDE's include support for MAVEN.
 
