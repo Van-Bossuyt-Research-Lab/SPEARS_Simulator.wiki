@@ -25,6 +25,8 @@ SPEARS is configured using MAVEN as a build architecture and resources manager. 
 1. Create a new Maven task "clean install" and name it build
 
 # Next Steps
+SPEARS should now be building and run on your computer.  To make sure you have everything setup try [Running a Demo Simulation](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Running-a-Simulation).
+
 If you are interested in using SPEARS for research you're still going to need to edit some code.  See the page [Using SPEARS](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Using-SPEARS) for instructions on where to start modifying simulation object.
 
 If you are interested in doing more extensive development in SPEARS, see [Developing for SPEARS](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Developing-for-SPEARS) for more information.
