@@ -24,29 +24,20 @@ Whether you are on Mac or Windows I would recommend using GitHub for Windows (Ma
 1. you don't need to enter a password anywhere as Git will ask you to sign in to GitHub every time you try to commit code.
 
 # Getting the Project
-## Navigate to the repository on GitHub.com
-1. In the top left of the GitHub home page change the user from yourself to CSM-PHM-Project  
-![GitHub Profile Select](https://lh4.googleusercontent.com/rW3_zl0uRi2OBerjN3tUQUVfN8CIOOCXAdbEWQbSV8xh-abgyHVWDThbw6iWXSSQGoHrkXDO1DXhxJE=w1413-h698)  
-1. On the right hand side of the page, select this repository  
-![Repository Selection](https://lh3.googleusercontent.com/t7oTCrZxmcKCg4kBQP8yX6YLEwXCXz4-Ksier0TIP3QWXOw4Tm95A5c8r5Ey_awyZ5G21q2KKnIJSuE=w1413-h698)  
-1. Now in the bottom right corner you should see something like this:  
-![Repository Clone Options](https://lh3.googleusercontent.com/1NMHC6AYvH1e8dbXkP0LUI6aBkoo0HBcFCW3lxAOxCbvA4qHD4WC6DskTsMjS3Bfhu53FF7KdTdi3qI=w1413-h698)  
-1. If you are using GitHub click "Clone in Desktop", if you are using Git copy the URL
+There are two different ways to get source code from GitHub depending on how you intend to use SPEARS.
 
-## On GitHub
-1. Go back the gitHub application we minimized a while back ti should be showing a prompt to select a folder
-1. Choose the folder you just made in the Eclipse loader.  DO NOT create a new folder for the project.
-1. And you got it
+## Using SPEARS for Research
+If you are going to use SPEARS for research you should `fork` the repository so you have full control over your own edits.
+1. Clink on the Code tab at the top of this page to return to source code view of SPEARS
+1. Once there you should see the option to Fork the project (you must be signed in) ![GitHub_Fork](http://van-bossuyt-research-lab.github.io/SPEARS_Simulator/wiki_pics/github_fork.png)
+1. Once you've forked the project, there should be a SPEARS repository connected to your account (not ours)
+1. Open your SPEARS repo and follow the instructions below for cloning the project
 
-## On Git
-1. Go back to the Git command line and use `cd folder_name` to navigate to the folder you made in the Eclipse loader.
-1. Use the `mkdir project_name` command to create a new folder for the project
-1. `cd` into your new folder
-1. Use the `git init` command to create a new repository
-1. Then type `git remote add origin` add a space and paste in the URL you just copied with `Shift`+`insert` or by right-clicking.
-1. Press enter to submit the command
-1. You may be asked to sign into GitHub depending on what we've set the visibility as
-1. And you got it
+## Developing for SPEARS
+If you intend on developing for SPEARS you should `clone` the repository locally.  Also make sure to check out our
+1. Clink on the Code tab at the top of this page to return to source code view of SPEARS
+1. Once there you should the option to `Clone or Download` ![GitHub_Clone](http://van-bossuyt-research-lab.github.io/SPEARS_Simulator/wiki_pics/github_clone.png)
+1. Clinking on that button will open several options.  We recommend using `Open in Desktop` but you can also manually clone from the command line
 
 # Set Up Your IDE
 Use either Eclipse or IntelLiJ (recommended) to work on and run the project.
