@@ -1,7 +1,7 @@
 
 # Building Experiments in SPEARS
 
-SPEARS should now be building and run on your computer.  The next step is to get it to run what you want.  SPEARS is designed with 4 implementable objects you can use to customize your simulations.  Each implementation of one of these is linked to a particular Platform.  For more information on Platforms see the [Overview](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Overview-of-Platforms-in-SPEARS).  SPEARS comes with examples of each of these objects and you can check them out by [Running a Demo Simulation](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Running-a-Simulation).
+The next step is to get it to run what you want.  SPEARS is designed with 4 implementable objects you can use to customize your simulations.  Each implementation of one of these is linked to a particular Platform.  For more information on Platforms see the [Overview](https://github.com/Van-Bossuyt-Research-Lab/SPEARS_Simulator/wiki/Overview-of-Platforms-in-SPEARS).
 
 ## Modifying Platforms
 Platforms are controlled using a Physics Model and an Autonomous Code Model.  Physics Models should control how the Platform interacts with its Environment while the Autonomous Code Model should obtain information from the Environment and use it to make decisions and issue commands.
